@@ -267,6 +267,8 @@ include::topics/gudid/GUDIDRecord_00863840000223.adoc[leveloffset=+1]
 
 include::topics/gudid/GUDIDRecord_07333066019604.adoc[leveloffset=+1]
 
+include::topics/gudid/GUDIDRecord_07333066019659.adoc[leveloffset=+1]
+
 include::topics/ext/regulatory/den160003-classification-order.adoc[leveloffset=+1]
 
 include::topics/ext/regulatory/den160003-decision-summary-device-identification.adoc[leveloffset=+1]
