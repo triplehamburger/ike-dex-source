@@ -1,0 +1,184 @@
+// ext-fda-k062770-510k-summary
+// Topic: FreeStyle CoPilot 510(k) Summary K062770
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k062770-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K062770, Abbott Diabetes Care Inc., CoPilot Health Management System, diabetes data management software, predicate K040628, Indications for Use, clearance letter, substantial equivalence
+:topic-summary: Reproduces, from the OCR layer of a scan, Abbott Diabetes Care's 510(k) Summary of October 26, 2006 for K062770, the CoPilot Health Management System (PC-based diabetes data management software), with the FDA clearance letter of January 16, 2007 as pictures and the Indications for Use form.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 5-page scanned PDF (Abbott Diabetes Care's 510(k) Summary on pages 1 and 2, the FDA clearance letter stamped 'JAN 16 2007' on pages 3 and 4, and the Indications for Use form on page 5) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a '510(k) Summary', not the DECISION SUMMARY template. The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. The summary part was written by Abbott Diabetes Care, so reuse beyond FDA's public release may need Abbott's permission. No copyright notice is stated; the text uses the marks CoPilot, FreeStyle and Precision without ownership statements. The PDF is a scan (PDF created January 17, 2007, with no creator or producer) whose invisible OCR text layer is noisy on letterheads, stamps and headings; it was converted with the layout engine from that text layer, with OCR default on. Data integrity: the converter's SCAN-OCR-LAYER check (3099 characters of OCR text; every number, unit and identifier is unverified) and 4 token mismatches in the fidelity run, left as converted by decision: '502' appears in the AsciiDoc but not in the PDF text, 'K040628' (the predicate, written 'K0(c4l0e6a2re8d )') and one of the two '94502' are lost, and the street number '1360' is read '1380' in the letterhead; the DATA-CHECK comment was removed by decision. Left as converted by decision: the fidelity text gates failed (content recall 98.4% against 99.5%, in-order recall 98.4% against 99%); pages 1 to 5 are covered by pictures, and five full-page pictures keep their REVIEW comments (the pages 3 and 4 clearance letter and the page 5 Indications for Use form appear only as pictures, with the form's text also in the OCR layer); the headings are OCR-garbled ('_GeneralI In formation_', '_DevicDe esc ripti on_', '== Abbott', 'DivisIon Sig- ff'); the submitter block runs together ('1360 South Loop Road AlamCAe d9a4, 502'); the predicate line reads 'Precision Lirn ka Diabetes Data Management System K0(c4l0e6a2re8d ) 3/25/2004, under'; the letterhead reads 'Abbott Diabetes Care 1380 South Loop Road.'; the Form's check box reads 'Over-The-Counter Use X' as printed and its signature and concurrence lines are OCR noise; the product names carry OCR trademark marks ('CoPilotTM', 'CoPilotA M'). Nothing was hand-corrected. Six index terms. Hard line breaks (+) were added to the page 1 letterhead address ('Abbott Diabetes Care' / '1380 South Loop Road.') and the contact name and title ('Mary Rose' / 'Regulatory Affairs Supervisor'), and the running page furniture was removed, by the user's decision, with the words otherwise unchanged: the repeated Abbott letterhead at the top of page 2 ('Abbott Laboratories Abbott Diabetes Care 1380 South Loop Road, Alameda, CA 94502') and the 'Abbott / A Promise for Life' logo footer of pages 1 and 2 (as OCR-read: the heading '== Abbott' with the line "A Pro' se for te", and the list fragment '[start=2] . *Abbott*' with 'A Promise for Lile'); left as converted: the garbled submitter address and predicate lines, the 'Label:' / value pairs of the page 1 summary table (which are separate paragraphs, not short lines of one block), and the Indications for Use form text. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); Over-The-Counter Use is the checked box in the page image (the OCR 'X' was kept in the item, and 'AND/OR' stays at the end of the Prescription Use item), and the OCR noise of the page-number and Division Sign-Off lines was left as converted.
+:topic-related: gudid-00357599000172, ext-fda-k062770-clearance-letter
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Abbott Diabetes Care Inc. 510(k) Summary, FDA clearance letter and Indications for Use: K062770, CoPilot Health Management System. Applicant: Abbott Diabetes Care Inc. 510(k) Summary date prepared October 26, 2006; FDA letter stamped January 16, 2007 (it corrects the letter of December 14, 2006); 5 pages (scanned), PDF created January 17, 2007. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf6/K062770.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k062770-510k-summary]]
+= FreeStyle CoPilot 510(k) Summary K062770
+
+indexterm:[regulatory decision, 510(k) summary]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-copilot-510k-summary-k062770/k062770-510k-summary-image-01.png["Picture on page 1",width=829]
+
+Abbott Laboratories
+
+Abbott Diabetes Care +
+1380 South Loop Road.
+
+== 510(k) Summary
+
+indexterm:[510(k) summary, K062770]
+
+=== _GeneralI In formation_
+
+Submitter Information Abbott Diabetes Care Inc.
+
+1360 South Loop Road AlamCAe d9a4,
+502
+
+Contact Person:
+
+Mary Rose +
+Regulatory _Affairs_ *Supervisor*
+
+Telephone No.:
+
+510.239.2634
+
+Fax No.
+
+510.864.4770
+
+Date Prepared October 26,
+2006
+
+*Device Information:*
+
+Proprietary Name:
+
+CoPilotA M Health Management System
+
+Common Name:
+
+Data Management Software
+
+Predicate Device:
+
+Precision Lirn ka Diabetes Data Management System
+K0(c4l0e6a2re8d ) 3/25/2004,
+under
+
+==== _DevicDe esc ripti on_
+
+indexterm:[device description, PC-based software]
+
+The CoPilotTM Health Management System is a PC-based software
+application that permits people with diabetes,
+their healthcare team,
+and caregivers to upload data from FreeStyle and Precision
+Blood Glucose Monitoring Systems into the CoPilot System.
+The CoPilotTM Health Management System is intended for use in
+home and clinical settings to upload data from these devices to
+a patient's or healthcare professional's computer where the
+data may be saved,
+displayed in a number of formats,
+printed, or exported to an authorized user.
+
+==== _Intended Use_
+
+indexterm:[intended use, diabetes data management]
+
+The CoPilotTM Health Management System is intended for use in
+the home and clinical settings by people with diabetes and
+healthcare professionals as an aid in the review,
+analysis and evaluation of historical glucose test results in
+support of an effective diabetes management program.
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-copilot-510k-summary-k062770/k062770-510k-summary-image-02.png["Picture on page 2",width=829]
+
+=== _Technological Characteristics_
+
+The CoPilot Health Management System software is a data
+acquisition and storage application used for diabetes data management.
+The CoPilot software features three main data functions of data entry,
+reports, and synchronization.
+
+CoPilot Health Management System software operates in a
+Microsoft Windows Operating System platform.
+The software allows the user to display a variety of graphs and
+statistics based on user-selectable date intervals,
+time of day segments,
+and blood glucose target ranges.
+
+==== _Performance Data_
+
+indexterm:[performance data, software verification]
+
+The CoPilotTm Health Management System software has been
+developed in accordance with the FDA's _Guidance for the
+Content of Premarket Submission for Medical Devices Containing
+Software (May_ 1 1,
+2005) and General _Principles of Software Validation 1/1
+1/2002: Final Guidance for Industry and FDA Staff,_ where
+applicable and appropriate.
+
+Software, Software QA,
+and System verification testing demonstrates that the
+CoPilotTMA Health Management System meets the performance
+requirements for the intended use of the system.
+
+==== _Non-clinical/Clinical Conclusions_
+
+Results of non-clinical and clinical testing demonstrate that
+the performance of the CoPilotTm Health Management System is
+acceptable and comparable to the performance and safety
+characteristics of the predicate device when used according to
+its intended use.
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-copilot-510k-summary-k062770/k062770-510k-summary-image-03.png["Picture on page 3",width=816]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-copilot-510k-summary-k062770/k062770-510k-summary-image-04.png["Picture on page 4",width=816]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-copilot-510k-summary-k062770/k062770-510k-summary-image-05.png["Picture on page 5",width=829]
+
+Indications for Use +
+indexterm:[indications for use, over-the-counter]
+
+510(k) Number (if known): +
+k062770
+
+Device Name: +
+CoPilotTM Health Management System
+
+Indications For Use: +
+The CoPilotTM Health Management System is intended for use in
+the home and clinical
+settings by people with diabetes and healthcare professionals
+as an aid in the review,
+analysis and evaluation of historical glucose test results in
+support of an effective diabetes management program.
+
+* [ ] Prescription Use (Part 21 CFR 801 Subpart D) AND/OR
+* [x] Over-The-Counter Use ++__X__++ (21 CFR 801 Subpart C)
+
+(PLEASE DO NOT WRITE BELOW THIS LINE-CONTINUE ON ANOTHER PAGE IF NEEDED)
+
+[.text-center]
+Concurrence of CDRH,
+Office of In Vitro Diagnostic Devices (OIVD)
+
+f/i ++~++++~++++~++'?Page
+l of/
+
+DivisIon Sig- ff +
+Office of in Vitro Dlagnosflc Device vaFlUation and Safety
