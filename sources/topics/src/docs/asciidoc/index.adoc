@@ -265,6 +265,8 @@ include::topics/ext/regulatory/nova-phox-ultra-510k-review-memo-k110648.adoc[lev
 
 include::topics/gudid/GUDIDRecord_00863840000223.adoc[leveloffset=+1]
 
+include::topics/gudid/GUDIDRecord_07333066019604.adoc[leveloffset=+1]
+
 include::topics/ext/regulatory/den160003-classification-order.adoc[leveloffset=+1]
 
 include::topics/ext/regulatory/den160003-decision-summary-device-identification.adoc[leveloffset=+1]
@@ -384,6 +386,10 @@ include::topics/ext/regulatory/rapidpoint-500e-510k-summary-k192240.adoc[levelof
 include::topics/ext/regulatory/cobas-u-601-510k-summary-k183432.adoc[leveloffset=+1]
 
 include::topics/ext/regulatory/etest-aza-510k-summary-k250856.adoc[leveloffset=+1]
+
+include::topics/ext/regulatory/unicap-specific-ige-510k-review-memo-k051218.adoc[leveloffset=+1]
+
+include::topics/ext/regulatory/unicap-specific-ige-510k-summary-k051218.adoc[leveloffset=+1]
 
 [preface]
 == About This Library
