@@ -45,6 +45,8 @@ include::topics/gudid/GUDIDRecord_00380740158057.adoc[leveloffset=+1]
 
 include::topics/gudid/GUDIDRecord_00380740190781.adoc[leveloffset=+1]
 
+include::topics/gudid/GUDIDRecord_00859462006095.adoc[leveloffset=+1]
+
 == External Sources: Regulatory
 
 include::topics/ext/regulatory/xpert-xpress-cov-2-plus-ifu.adoc[leveloffset=+1]
