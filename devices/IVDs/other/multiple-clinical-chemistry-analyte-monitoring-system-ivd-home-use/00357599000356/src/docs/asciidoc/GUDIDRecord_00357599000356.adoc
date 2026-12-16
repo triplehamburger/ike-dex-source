@@ -1,0 +1,23 @@
+= GUDID Device Record: FreeStyle Precision Neo (00357599000356)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: 00357599000356
+:device-name: FreeStyle Precision Neo
+:device-labeler: ABBOTT DIABETES CARE INC
+:device-gmdn-term: Multiple clinical chemistry analyte monitoring system IVD, home-use
+:document-type: GUDID
+:source-topic: gudid-00357599000356
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record will use in its :src-*: attributes, so the record's links resolve.
+// The topic carries its own numbering and lettering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// No IFU assembly: the package insert (FreeStyle Precision Neo Test Strips IFU) is present but not ingested for this device yet.
+
+include::{topics}/topics/gudid/GUDIDRecord_00357599000356.adoc[leveloffset=+1]
