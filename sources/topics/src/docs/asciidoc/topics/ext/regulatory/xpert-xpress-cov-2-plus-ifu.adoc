@@ -2562,7 +2562,7 @@ No specimen or amplicon carry-over contamination was observed in this study.
 == 21 References
 
 . Centers for Disease Control and Prevention. https://www.cdc.gov/coronavirus/2019-ncov/index.html. Accessed February 9, 2020.
-. bioRxiv. (https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1). Accessed March 3, 2020.
+. bioRxiv. link:https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1[{empty}(https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1)]. Accessed March 3, 2020.
 . Centers for Disease Control and Prevention. Biosafety in Microbiological and Biomedical laboratories (refer to latest edition). http://www.cdc.gov/biosafety/publications/
 . Clinical and Laboratory Standards Institute. Protection of Laboratory Workers from Occupationally Acquired Infections; Approved Guideline. Document M29 (refer to latest edition).
 . REGULATION (EC) No 1272/2008 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 December 2008 on the classification labeling and packaging of substances and mixtures amending and repealing, List of Precautionary Statements, Directives 67/548/EEC and 1999/45/EC (amending Regulation (EC) No 1907/2007).

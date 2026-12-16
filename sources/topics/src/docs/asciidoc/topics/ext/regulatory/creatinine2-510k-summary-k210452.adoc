@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: 510(k) summary, K210452, clearance letter, Abbott Ireland Diagnostics Division, Creatinine2, creatinine, ARCHITECT c System, CGX, predicate k083809, precision, method comparison, interference
 :topic-summary: Reproduces the FDA clearance letter of March 22, 2022, the Indications for Use form (FDA 3881) and Abbott Ireland Diagnostics Division's 510(k) Summary for K210452: the Creatinine2 assay (List No. 04S95), a kinetic alkaline picrate test for creatinine in serum, plasma and urine on the ARCHITECT c System, compared with the predicate Creatinine (k083809), with reportable interval, precision, accuracy, detection limit, linearity, interference, method comparison and tube type studies.
-:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 22-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Abbott's 510(k) Summary, Section 5) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary, and IKE-DEX-INGEST says not to apply the DeX shape to 510(k) summaries; the Decision Summary is the separate topic dex-k210452. Converted with the Docling engine by decision: the tagged engine (the default) garbled the Within-Laboratory SD and %CV columns of both precision tables on pages 11 and 12, and the layout engine gave the same result. Docling reads text by OCR or a layout model, so every number, unit and comparator was checked token by token against the PDF text layer and the page images: no clinical number is wrong. The converter's comment block (its text-unverified and replacement-character checks) was removed after the decisions below; the converter's own title was replaced by the topic title, and the picture alt text 'Image 1' was replaced by a description (the picture is the FDA logo from page 1). HAND-CORRECTED by decision, NOT reproducible by re-running the converter: (1) page 3 Form FDA 3881 type-of-use line, which the converter emitted as '* [ ] U+FFFD Prescription Use ... D Over-The-Counter Use', was set to '[x] Prescription Use' and '[ ] Over-The-Counter Use' as the page marks them; (2) page 2 hyphens lost at line breaks were restored in four fda.gov URLs (postmarketing-safety-reporting-combination-products, medical-device-reporting-mdr-how-report-medical-device-problems, medical-devices/device-advice-comprehensive-regulatory-assistance, regulatory-assistance/contact-us-division-industry-and-consumer-education-dice) from the PDF hyperlink targets, and 'Sections 531542' was set to 'Sections 531-542'; (3) page 3 OCR misreads were set to the printed text: '0MB' to 'OMB' (twice), '51 0(k) Number' to '510(k) Number' and 'PRAStaff@fda.hhS.(JOV' to 'PRAStaff@fda.hhs.gov'. A re-conversion reintroduces all of these. Left as converted by decision, nothing hand-corrected: all 42 headings are level 2 (roman-numeral sections, lettered subsections and sub-labels such as Serum/Plasma and Urine at one level, and a 'Reagents' sub-label); footnote lines that start with an asterisk are read as list bullets; the signature and Re: blocks run together; multi-line table cells are flattened; the method-comparison banner text is repeated in each header cell and the precision tables carry flattened spanning headers; dashes shown as hyphens; the hidden text 'Doc ID# 04017.04.32' is left garbled in the body (Do c ID# 04017 . 04 . 32); bold, italic and the Federal Register and Section 5-VII links are lost; the Form 3881 footer lines were not reproduced. The letter and the summary assert substantial equivalence to the predicate; the document states no copyright notice and names ARCHITECT, Creatinine2 and CLSI without ownership statements. The summary part was written by Abbott, so reuse beyond FDA's public release may need its permission. The instrument named is the ARCHITECT c System, whereas the GUDID record gudid-00380740159528 describes the Alinity catalog 04T9120 and states no premarket submission number. Ten index terms.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 22-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Abbott's 510(k) Summary, Section 5) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary, and IKE-DEX-INGEST says not to apply the DeX shape to 510(k) summaries; the Decision Summary is the separate topic dex-k210452. Converted with the Docling engine by decision: the tagged engine (the default) garbled the Within-Laboratory SD and %CV columns of both precision tables on pages 11 and 12, and the layout engine gave the same result. Docling reads text by OCR or a layout model, so every number, unit and comparator was checked token by token against the PDF text layer and the page images: no clinical number is wrong. The converter's comment block (its text-unverified and replacement-character checks) was removed after the decisions below; the converter's own title was replaced by the topic title, and the picture alt text 'Image 1' was replaced by a description (the picture is the FDA logo from page 1). HAND-CORRECTED by decision, NOT reproducible by re-running the converter: (1) page 3 Form FDA 3881 type-of-use line, which the converter emitted as '* [ ] U+FFFD Prescription Use ... D Over-The-Counter Use', was set to '[x] Prescription Use' and '[ ] Over-The-Counter Use' as the page marks them (since restructured, see the last sentence of this note); (2) page 2 hyphens lost at line breaks were restored in four fda.gov URLs (postmarketing-safety-reporting-combination-products, medical-device-reporting-mdr-how-report-medical-device-problems, medical-devices/device-advice-comprehensive-regulatory-assistance, regulatory-assistance/contact-us-division-industry-and-consumer-education-dice) from the PDF hyperlink targets, and 'Sections 531542' was set to 'Sections 531-542'; (3) page 3 OCR misreads were set to the printed text: '0MB' to 'OMB' (twice), '51 0(k) Number' to '510(k) Number' and 'PRAStaff@fda.hhS.(JOV' to 'PRAStaff@fda.hhs.gov'. A re-conversion reintroduces all of these. Left as converted by decision, nothing hand-corrected: all 40 headings are level 2 (roman-numeral sections, lettered subsections and sub-labels such as Serum/Plasma and Urine at one level, and a 'Reagents' sub-label); footnote lines that start with an asterisk are read as list bullets; the signature and Re: blocks run together; multi-line table cells are flattened; the method-comparison banner text is repeated in each header cell and the precision tables carry flattened spanning headers; dashes shown as hyphens; the hidden text 'Doc ID# 04017.04.32' is left garbled in the body (Do c ID# 04017 . 04 . 32); bold, italic and the Federal Register and Section 5-VII links are lost; the Form 3881 footer lines were not reproduced. The letter and the summary assert substantial equivalence to the predicate; the document states no copyright notice and names ARCHITECT, Creatinine2 and CLSI without ownership statements. The summary part was written by Abbott, so reuse beyond FDA's public release may need its permission. The instrument named is the ARCHITECT c System, whereas the GUDID record gudid-00380740159528 describes the Alinity catalog 04T9120 and states no premarket submission number. Ten index terms. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); no PDF of K210452 was available for this restructuring, so the checked box rests on the converted text (the hand-corrected [x] Prescription Use), and the unchecked Over-The-Counter Use is now continuation text of the Prescription Use item without its own [ ] marker, as in the PAXgene model; the words and the heading-level count (the DEPARTMENT OF HEALTH AND HUMAN SERVICES and Indications for Use headings were removed, 42 to 40) are otherwise unchanged.
 :topic-related: gudid-00380740159528, dex-k210452
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Abbott Ireland Diagnostics Division. 510(k) clearance letter, Indications for Use and 510(k) Summary: K210452, Creatinine2. Applicant: Abbott Ireland Diagnostics Division. FDA letter dated March 22, 2022 (Doc ID 04017.04.32; Dated December 6, 2021, Received December 8, 2021); Abbott 510(k) Summary, Date Summary Prepared December 6, 2021 (Section 5, Attachment 2); 22 pages. Retrieved November 24, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210452.pdf
@@ -128,14 +128,14 @@ For comprehensive regulatory information about medical devices
 and radiation-emitting products,
 including information about labeling regulations,
 please see Device Advice
-(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
 and CDRH Learn
-(https://www.fda.gov/training-and-continuing-education/cdrh-learn).
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
 Additionally,
 you may contact the Division of Industry and Consumer Education
 (DICE) to ask a question about a specific regulatory topic.
 See the DICE website
-(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
 for more information or contact DICE by email
 (DICE@fda.hhs.gov) or phone (1-800-638-2041 or 301-796-7100).
 
@@ -149,26 +149,23 @@ Devices and Radiological Health
 
 Enclosure
 
-== DEPARTMENT OF HEALTH AND HUMAN SERVICES
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use +
 
-Food and Drug Administration
-
-== Indications for Use
-
+Form Approved: OMB No. 0910-0120 +
+ Expiration Date:
+06/30/2023 +
 indexterm:[indications for use, creatinine in serum plasma and urine]
+_See PRA Statement below._
 
-Form Approved:
-OMB No. 0910-0120 Expiration Date:
-06/30/2023 See PRA Statement below.
-
-510(k) Number (if known)
-
+510(k) Number _(if known)_ +
 k210452
 
-Device Name Creatinine2
+Device Name +
+Creatinine2
 
-Indications for Use (Describe)
-
+Indications for Use _(Describe)_ +
 The Creatinine2 assay is used for the quantitation of
 creatinine in human serum,
 plasma, or urine on the ARCHITECT c System.
@@ -178,11 +175,12 @@ and treatment of renal diseases,
 in monitoring renal dialysis,
 and as a calculation basis for measuring other urine analytes.
 
-Type of Use (Select one or both,
-as applicable)
+Type of Use _(Select one or both,
+as applicable)_
 
-* [x] Prescription Use (Part 21 CFR 801 Subpart D)
-* [ ] Over-The-Counter Use (21 CFR 801 Subpart C)
+* [x] Prescription Use (Part 21 CFR 801 Subpart D) +
+Over-The-Counter
+Use (21 CFR 801 Subpart C)
 
 == CONTINUE ON A SEPARATE PAGE IF NEEDED.
 

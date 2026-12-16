@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: 510(k) summary, K231481, clearance letter, Cepheid, GeneXpert, SARS-CoV-2 influenza RSV, predicate DEN200031, performance studies
 :topic-summary: Reproduces the FDA clearance letter of August 17, 2023, the Indications for Use form and Cepheid's 510(k) Summary for K231481, Xpert Xpress CoV-2/Flu/RSV plus on GeneXpert Dx and Infinity systems: device description, intended use, comparison with the BioFire Respiratory Panel 2.1 predicate (DEN200031), analytical and clinical performance and the conclusion.
-:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 37-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Cepheid's 34-page 510(k) Summary) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary, and IKE-DEX-INGEST says not to apply the DeX shape to 510(k) summaries. The PDF has no tags, so the layout engine converted it. Left as converted by decision: spurious spacer columns in most tables, a garbled signature overlay ('JJoseoph Bsrigegs, Pph.D.h Briggs -S'), mangled Doc ID text, the DICE@fda.hhs.gov address not made a link, the Table 5 caption not made a block title, and under-detected bold. No copyright notice is stated; the text uses registered-trademark marks (Xpert®, GeneXpert®, I-CORE®, eNAT®, UTM®, BioFire®, FilmArray®) without ownership statements. The summary part was written by Cepheid, so reuse beyond FDA's public release may need Cepheid's permission. Seven index terms.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 37-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Cepheid's 34-page 510(k) Summary) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary, and IKE-DEX-INGEST says not to apply the DeX shape to 510(k) summaries. The PDF has no tags, so the layout engine converted it. Left as converted by decision: spurious spacer columns in most tables, a garbled signature overlay ('JJoseoph Bsrigegs, Pph.D.h Briggs -S'), mangled Doc ID text, the DICE@fda.hhs.gov address not made a link, the Table 5 caption not made a block title, and under-detected bold. No copyright notice is stated; the text uses registered-trademark marks (Xpert®, GeneXpert®, I-CORE®, eNAT®, UTM®, BioFire®, FilmArray®) without ownership statements. The summary part was written by Cepheid, so reuse beyond FDA's public release may need Cepheid's permission. Eight index terms. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); no PDF of K231481 was available for this restructuring and the converted text shows no mark for either box, so no [x] or [ ] marker was added and the Type of Use lines are plain hard-broken text without a list item; the Form 3881 header, which the converter had interleaved with 'Form Approved' and 'Expiration Date', was put back in the printed order of the model form (department, agency, title, then Form Approved and Expiration Date), and the index term 'indications for use, FDA Form 3881' was added.
 :topic-related: gudid-07332940008604, dex-k231481, ext-cepheid-xpert-xpress-cov2-flu-rsv-plus-ifu-302-8057
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Cepheid. 510(k) clearance letter, Indications for Use and 510(k) Summary: K231481, Xpert Xpress CoV-2/Flu/RSV plus. Applicant: Cepheid. FDA letter dated August 17, 2023 (Doc ID 04017.06.03); Cepheid 510(k) Summary, Date of Preparation May 22, 2023; 37 pages. Accessed November 19, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231481.pdf
@@ -152,23 +152,23 @@ Quality Center for Devices and Radiological Health
 
 Enclosure
 
-DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
-OMB No. 0910-0120 Food and Drug Administration Expiration Date:
-06/30/2023
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use +
 
-*Indications for Use*
-
+Form Approved: OMB No. 0910-0120 +
+ Expiration Date:
+06/30/2023 +
+indexterm:[indications for use, FDA Form 3881]
 _See PRA Statement below._
 
-510(k) Number _(if known)_
-
+510(k) Number _(if known)_ +
 K231481
 
-Device Name
-
+Device Name +
 Xpert Xpress CoV-2/Flu/RSV _plus_
 
-Indications for Use _(Describe)_
+Indications for Use _(Describe)_ +
 
 The Xpert Xpress CoV-2/Flu/RSV _plus_ test,
 performed on the GeneXpert Dx and GeneXpert Infinity Systems,
@@ -218,7 +218,8 @@ or other patient management decisions.
 Type of Use _(Select one or both,
 as applicable)_
 
-Prescription Use (Part 21 CFR 801 Subpart D) Over-The-Counter
+Prescription Use (Part 21 CFR 801 Subpart D) +
+Over-The-Counter
 Use (21 CFR 801 Subpart C)
 
 [.text-center]

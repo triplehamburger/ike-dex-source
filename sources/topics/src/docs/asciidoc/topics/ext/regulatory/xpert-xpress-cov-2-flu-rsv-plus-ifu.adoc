@@ -3568,7 +3568,7 @@ positive control result preceding the retest.
 == 21 References
 
 . Centers for Disease Control and Prevention. https://www.cdc.gov/coronavirus/2019-ncov/index.html. Accessed February 9, 2020.
-. bioRxiv. (https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1). Accessed March 3, 2020.
+. bioRxiv. link:https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1[{empty}(https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1)]. Accessed March 3, 2020.
 . Morris DE, Cleary DW, Clarke SC. Secondary Bacterial Infections Associated with Influenza Pandemics. Front Microbiol. 2017 Jun 23;8:1041. doi: 10.3389/fmicb.2017.01041. PMCID 28690590; PMCID: PMC5481322.
 . http://www.cdc.gov/flu/about/viruses/types.htm. Accessed on May 19, 2016.
 . http://www.cdc.gov/RSV/index.html. Accessed on March 14, 2013.

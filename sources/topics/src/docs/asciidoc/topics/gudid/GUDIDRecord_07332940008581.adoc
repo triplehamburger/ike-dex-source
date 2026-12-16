@@ -39,11 +39,14 @@
 . *Catalog Number:* XPRS-COV2-10
 . *Company Name:* CEPHEID
 . *Device Description:* Xpert® Xpress CoV-2 plus
-. *Primary DI Number:* 07332940008581 indexterm:[device identification, primary DI]
-. *Issuing Agency:* GS1 indexterm:[device identification, GS1]
+. *Primary DI Number:* 07332940008581
+indexterm:[device identification, primary DI]
+. *Issuing Agency:* GS1
+indexterm:[device identification, GS1]
 . *Commercial Distribution End Date:*
 . *Device Count:* 1
-. *Labeler D-U-N-S® Number{asterisk}:* 956711444 indexterm:[device identification, labeler D-U-N-S number] +
+. *Labeler D-U-N-S® Number{asterisk}:* 956711444
+indexterm:[device identification, labeler D-U-N-S number] +
 {asterisk}Terms of Use
 
 == DEVICE CHARACTERISTICS
@@ -125,7 +128,8 @@ No
 
 == STERILIZATION
 
-. *Device Packaged as Sterile:* No indexterm:[device identification, sterilization]
+. *Device Packaged as Sterile:* No
+indexterm:[device identification, sterilization]
 . *Requires Sterilization Prior to Use:* No
 . *Sterilization Method:* No Sterilization Methods Found
 

@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: 510(k) summary, K063591, VITROS CREA Slides, VITROS Calibrator Kit 1, creatinine test system, Ortho-Clinical Diagnostics, Special 510(k), predicate K001310, clearance letter, Indications for Use
 :topic-summary: Reproduces Ortho-Clinical Diagnostics' 510(k) Summary, the FDA clearance letter of December 15, 2006 and the Indications for Use form for K063591, a Special 510(k) for VITROS Chemistry Products CREA Slides and Calibrator Kit 1 (creatinine test system), compared with predicate K001310.
-:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 7-page scanned PDF (Ortho-Clinical Diagnostics' 510(k) Summary on pages 1-4, FDA clearance letter on pages 5-6, Indications for Use form on page 7) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a '510(k) Summary', not the DECISION SUMMARY template. The file was named K063591_decision_summary.pdf, but FDA's K063591 page lists this PDF (pdf6) as 'Summary'; the file names of this document and the review memo are swapped relative to FDA's labels. The PDF is a scan (every page is one image) whose hidden OCR text layer is noisy only on stamps, handwriting and the logo; it was converted with the default engine from that text layer, with OCR default on. Letter date: the page-5 stamp's last digit is a broken 5 or 6 and cannot be read reliably; the date December 15, 2006 is taken from the decision date in FDA's 510(k) database. HAND-CORRECTED by decision, NOT reproducible by re-running the converter: (1) page 1 e-mail 'mbyme3@ocdus.jnj.com' to 'mbyrne3@ocdus.jnj.com'; (2) page 3 'K0013 10' to 'K001310'; (3) footers on pages 1-4 'VITROS Calibrator Kit I' to 'VITROS Calibrator Kit 1' (4 occurrences); (4) page 6 URL 'index.htm1' to 'index.html'; (5) page 7 'Page I of 1' to 'Page 1 of 1'; (6) 'SPECIAL 5 10(K) SUBMISSION' to 'SPECIAL 510(K) SUBMISSION' (page 1 footer) and 'Section 5 10(k)' to 'Section 510(k)' (page 5); (7) page 3 '1800m g/day' to '1800 mg/day'. Left as converted: 3 // REVIEW comments (full-page pictures of pages 2, 4 and 5), 0 // Check comments; stamp, logo and handwriting lines from the text layer, namely page 1 the title line '.tS (' and bogus heading 'Ortho-Clinical Diagnostics' with logo text 'a fvomparny' and the stamp 'DEC 1 b ZOOS', page 1 the handwritten number as 'k', page 5 the stamp 'DEC _1 6_ 2006', page 6 the signature as garbled text ('CO~ ~tA IA', 'AA45, Di-') and the printed name as 'Vean M. Cooper', and page 7 the handwritten number '/(Ot0.3s5'/' and 'Vitn,''; other known text-layer slips such as 'Kit1', 'Kit I' in body text, 'Table I', the footnote marks and the flattened table on page 3, and the page-3 and page-7 reading order. The PDF asserts no copyright, trademark-ownership or license terms.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 7-page scanned PDF (Ortho-Clinical Diagnostics' 510(k) Summary on pages 1-4, FDA clearance letter on pages 5-6, Indications for Use form on page 7) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a '510(k) Summary', not the DECISION SUMMARY template. The file was named K063591_decision_summary.pdf, but FDA's K063591 page lists this PDF (pdf6) as 'Summary'; the file names of this document and the review memo are swapped relative to FDA's labels. The PDF is a scan (every page is one image) whose hidden OCR text layer is noisy only on stamps, handwriting and the logo; it was converted with the default engine from that text layer, with OCR default on. Letter date: the page-5 stamp's last digit is a broken 5 or 6 and cannot be read reliably; the date December 15, 2006 is taken from the decision date in FDA's 510(k) database. HAND-CORRECTED by decision, NOT reproducible by re-running the converter: (1) page 1 e-mail 'mbyme3@ocdus.jnj.com' to 'mbyrne3@ocdus.jnj.com'; (2) page 3 'K0013 10' to 'K001310'; (3) footers on pages 1-4 'VITROS Calibrator Kit I' to 'VITROS Calibrator Kit 1' (4 occurrences); (4) page 6 URL 'index.htm1' to 'index.html'; (5) page 7 'Page I of 1' to 'Page 1 of 1'; (6) 'SPECIAL 5 10(K) SUBMISSION' to 'SPECIAL 510(K) SUBMISSION' (page 1 footer) and 'Section 5 10(k)' to 'Section 510(k)' (page 5); (7) page 3 '1800m g/day' to '1800 mg/day'. Left as converted: 3 // REVIEW comments (full-page pictures of pages 2, 4 and 5), 0 // Check comments; stamp, logo and handwriting lines from the text layer, namely page 1 the title line '.tS (' and bogus heading 'Ortho-Clinical Diagnostics' with logo text 'a fvomparny' and the stamp 'DEC 1 b ZOOS', page 1 the handwritten number as 'k', page 5 the stamp 'DEC _1 6_ 2006', page 6 the signature as garbled text ('CO~ ~tA IA', 'AA45, Di-') and the printed name as 'Vean M. Cooper', and page 7 the handwritten number '/(Ot0.3s5'/' and 'Vitn,''; other known text-layer slips such as 'Kit1', 'Kit I' in body text, 'Table I', the footnote marks and the flattened table on page 3, and the page-3 and page-7 reading order. The PDF asserts no copyright, trademark-ownership or license terms. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); this is the older Indications for Use statement of a scanned PDF and no PDF page image was available, so it was not turned into check boxes: the 'X' printed after Prescription Use stays as converted text, the fields received hard-broken labels and the title line was kept without a department heading, the garbled handwritten number, the 'Vitn,' stamp text and the run-on device names were left as converted, and nothing was reordered.
 :topic-related: gudid-10758750002849, ext-ortho-vitros-crea-slides-ifu-j27323, ext-fda-k063591-review-memo, dex-k182063, ext-fda-k182063-510k-summary
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Ortho-Clinical Diagnostics, Inc. 510(k) Summary, FDA clearance letter and Indications for Use: K063591, VITROS Chemistry Products CREA Slides and VITROS Chemistry Products Calibrator Kit 1 (Special 510(k); predicate K001310). Applicant: Ortho-Clinical Diagnostics, Inc. 510(k) Summary prepared November 29, 2006; FDA letter dated December 15, 2006; 7 pages (scanned). Retrieved November 22, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf6/K063591.pdf
@@ -379,19 +379,17 @@ Director Division of Chemistry and Toxicology Office of _In
 Vitro_ Diagnostic Device Evaluation and Safety Center for
 Devices and Radiological Health
 
+Indications for Use +
 indexterm:[indications for use, prescription use]
 
-Indications for Use
+510(k) Number (if known): +
+/(Ot0.3s5'/
 
-510(k) Number (if known): /(Ot0.3s5'/
-
-Device Name:
-
+Device Name: +
 VITROS Chemistry Products CREA Slides VITROS Chemistry Products
 Calibrator Kit 1
 
-Indications for Use:
-
+Indications for Use: +
 For _in vitro_ diagnostic use only.
 
 VITROS CREA Slides quantitatively measure creatinine (CREA)
@@ -417,17 +415,14 @@ LI, Mg,
 PHOS, SALI,
 THEO, and URIC.
 
-Prescription Use X
-
-AND/OR Over-The-Counter Use
-
+Prescription Use X +
+AND/OR Over-The-Counter Use +
 (Part 21 CFR 801 Subpart D) (21 CFR 807 Subpart C)
 
 (PLEASE DO NOT WRITE BELOW THIS LINE-CONTINUE ON ANOTHER PAGE IF NEEDED)
 
 Concurrence of CDRH,
-Office of In Vitro Diagnostic Devices (OIVD)
-
+Office of In Vitro Diagnostic Devices (OIVD) +
 Office of In *Vitn,'* Diagnostic *Device* Evaluation and Safety
 
 Page 1 of 1
