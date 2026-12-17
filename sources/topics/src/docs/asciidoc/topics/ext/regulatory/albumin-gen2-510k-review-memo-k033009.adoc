@@ -19,9 +19,7 @@
 indexterm:[regulatory decision, special 510(k)]
 
 *SPECIAL 510(k):
-Device Modification*
-
-[.text-center]
+Device Modification* +
 *ODE Review Memorandum*
 
 *To:* THE FILE *RE:* DOCUMENT NUMBER [.underline]##K033009##
@@ -30,10 +28,8 @@ indexterm:[510(k) number, K033009]
 This 510(k) submission contains information/data on
 modifications made to the SUBMITTER’S own
 indexterm:[special 510(k), device modification]
-
 Class II, Class III or Class I devices requiring 510(k).
 The following items are present and acceptable
-
 (delete/add items as necessary):
 
 . The name and 510(k) number of the SUBMITTER’S previously cleared device. (For a
@@ -83,10 +79,7 @@ indexterm:[design control activities summary]
 device and its components,
 and the results of the analysis
 
-.. Based on the Risk Analysis, an identification of the verification and/or validation activities
-
-[.text-center]
-required, including methods or tests used and acceptance criteria to be applied
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied
 
 [loweralpha]
 [start=3]
