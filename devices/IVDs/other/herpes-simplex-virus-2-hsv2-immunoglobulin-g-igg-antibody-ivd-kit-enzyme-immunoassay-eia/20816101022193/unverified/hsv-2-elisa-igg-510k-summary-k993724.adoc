@@ -1,0 +1,986 @@
+// ext-fda-k993724-510k-summary
+// Topic: HSV-2 ELISA IgG 510(k) Summary K993724
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k993724-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K993724, clearance letter, MRL Diagnostics, HSV-2 ELISA IgG, EL0920G, herpes simplex virus serological reagents, MYF, sensitivity and specificity, predicate Zeus Scientific, substantial equivalence
+:topic-summary: Reproduces MRL Diagnostics' 510(k) Summary of Safety and Effectiveness for K993724, the HSV-2 ELISA IgG (catalog EL0920G), prepared January 10, 2000, the FDA clearance letter stamped February 1, 2000 and the Indications for Use page: device description, intended use, predicate devices, relative sensitivity and specificity, cross-reactivity and reproducibility studies.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 9-page scanned PDF (MRL Diagnostics' 510(k) Summary of Safety and Effectiveness on pages 1-6, the FDA clearance letter on pages 7-8 and an Indications for Use page on page 9) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a 510(k) Summary, not the DECISION SUMMARY template. FDA's 510(k) database page for K993724 (https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K993724, fetched via WebFetch on December 14, 2026) names the device 'HSV-2 ELISA IGG, Model EL0920G', applicant MRL Diagnostics (10703 Progress Way, Cypress, CA), decision date 02/01/2000, product code MYF, and lists this PDF (pdf/K993724.pdf) as the 510(k) summary; the source URL below is the one that page gives. The retrieval date, December 10, 2026, is the date chosen by the user. The summary part was written by MRL Diagnostics, so reuse beyond FDA's public release may need its permission. No copyright notice is stated; the document carries no trademark notice. The PDF is an image-only scan with no text layer (creator 'rpj71e3.tmp', title 'rpj71e3.tmp', author 'Unknown', Acrobat PDFWriter 2.01 for Windows, created March 14, 2000); it was converted by the Docling engine with its own OCR (the converter's OCR step for picture tables applies to the tagged and layout engines only), so every number, unit and identifier is unverified. Data integrity: one DOCLING-TEXT-UNVERIFIED finding; the fidelity check lists 266 data tokens as mismatches only because the PDF has no text layer to compare, and its text gate failed for the same reason (0 PDF words, in-order recall 0.0%). All left as converted by decision, and the DATA-CHECK comments were removed by decision. No '// Check' or '// REVIEW' comments. The converter's images were written to its own temporary folder and linked as absolute file: URLs; the 4 pictures (small crops of page stamps, signatures and logos) were copied from a re-run of the same conversion (text byte-identical apart from the temporary path) into the topic's image folder and the links repointed, a mechanical step by decision. The converter's own title line was replaced by the topic title. The converted text is heavily damaged by OCR and was compared with the page images of pages 1, 8 and 9 only. Left as converted by decision: the title block runs together ('MRL Diagnostics HSV-2 ELISA IgG ELO92OG Catalog No: K993724 510(k) Summary of Safety and Effectiveness Prepared January 10,.2000'; the PDF prints Catalog No. EL0920G); the label column (Applicant, Establishment Registration No, ...) is separated from its values and 'Predicate Device' runs into 'MRL Diagnostics FocusIMRL Inc: Company 10703 Progress Cypress, California 90630 Way' (the page-1 image shows 'a Focus/MRL Inc. Company'); the phone and telefax lines are converted as a list '[arabic, start=714] . 220-1900 . 220-1182'; 'mwagner@mrlinfo com' has lost its period; the classification reads '21 CFR 8866.3305' and 'Class MII' (the page prints §866.3305 and Class III); the 8 headings are all level 2 and include the stamp '== FEB 1 2000'; the Device Description and Intended Use are one two-column table whose first column is only 3% wide; the 'Expected Values' paragraph begins mid-sentence ('Expected Values the device with masked, archived and unselected sera ...') and several paragraphs have words missing or out of order ('presence or absence of class antibodies', 'for of immunocompromised patients'); table cells are misaligned or empty (for example 'VZV- | | 69.6-98.8%') and some figures look wrong ('Class MII', '{plus}', '(ELNB)'); the clearance letter and the stamps are reflowed with stray lines. Naming gap: the brand name 'HerpeSelect' that the GUDID record uses is not found in this document's OCR text; the document names the device 'HSV-2 ELISA IgG' (catalog EL0920G, OCR 'ELO92OG') and the database names 'HSV-2 ELISA IgG, Model EL0920G'; the GUDID record (DI 20816101022193, model EL0920G-5, DIASORIN MOLECULAR LLC) names 'HerpeSelect 2 ELISA IgG'. The IFU supplied with the zip (not ingested) is named Focus_HerpeSelect_2_ELISA_IgG_IFU_EL0920G_RevK_wayback-2021.pdf. The link rests on the premarket submission number in the GUDID record. . Six index terms. Hard line breaks (+) were added to the clearance letter's 'Re:' field list, the FDA letterhead address and the signature name and title block, and the running page headers (the page-2 header 'MRL Diagnostics K993724 HSV-2 ELISA IgG 510(k) Summary of Safety and Effectiveness ... (Page 2 of 6)', the page-4 header '510(k) Summary of Safety and Effectiveness Prepared January 10, 2000 (Page 4 of 6)' and the letter's page-2 header 'Page 2') were removed, by the user's decision, with the words otherwise unchanged; the page-1 title block with its '(Page 1 of 6)' header was left as the first occurrence of the header, and the page-1 label and value fields, and the clearance letter's addressee block were left as converted because the converter separated the labels from their values or scrambled the words. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); the 510(k) Number, Device Name and Indications for Use fields were put in the printed label-then-value order (the PDF prints each label with its value beside it), and the concurrence and signature lines and the Prescription Use mark (a picture; Prescription Use is the checked box in the page image) were left as converted.
+:topic-related: gudid-20816101022193
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and MRL Diagnostics. 510(k) Summary of Safety and Effectiveness, FDA clearance letter and Indications for Use: K993724, HSV-2 ELISA IgG, Catalog No. EL0920G (FDA database name HSV-2 ELISA IgG, Model EL0920G). Applicant: MRL Diagnostics. Summary prepared January 10, 2000; FDA letter stamped February 1, 2000; 9 pages (scanned). Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf/K993724.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k993724-510k-summary]]
+= HSV-2 ELISA IgG 510(k) Summary K993724
+
+indexterm:[510(k) summary, HSV-2 ELISA IgG]
+
+MRL Diagnostics HSV-2 ELISA IgG ELO92OG Catalog No:
+
+
+
+K993724
+
+
+
+510(k) Summary of Safety and Effectiveness Prepared January 10,.2000
+
+(Page 1 of 6)++_++
+
+
+
+Applicant
+
+
+
+Establishment Registration No
+
+
+
+Contact Person
+
+
+
+Phone
+
+
+
+Telefax
+
+
+
+E-mail
+
+
+
+Summary Date
+
+
+
+Device Name
+
+
+
+Classification
+
+
+
+Predicate Device MRL Diagnostics FocusIMRL Inc:
+Company 10703 Progress
+
+Cypress, California 90630 Way
+
+
+
+2023365
+
+
+
+Michael J. Wagner,
+Esq:
+
+
+
+[arabic, start=714]
+
+. 220-1900
+
+. 220-1182
+
+
+
+mwagner@mrlinfo com
+
+
+
+January 10,
+2000
+
+
+
+HSV-2 ELISA IgG
+
+
+
+Herpes Simplex Virus Serological Reagents
+
+
+
+21 CFR 8866.3305
+
+
+
+Class MII
+
+
+
+[arabic]
+
+. HSV-2 ELISA Test System, Zeus Scientific, Inc
+
+. HSV-2 Western Blot; University of Washington
+
+. HSV-2 Culture; University of Washington
+
+
+
+== FEB 1 2000
+
+
+
+indexterm:[test principle, HSV-2 IgG ELISA]
+
+[width="100%",cols="3%,97%",options="header",]
+
+|===
+
+|Device Description |In the MRL Diagnostics HSV-2 ELISA IgG assay, the
+
+polystyrene microwells are coated with recombinant gG-2 antigen. Diluted
+
+serum samples and controls are incubated in the wells to allow specific
+
+antibody present in the samples to react with the antigen: Nonspecific
+
+reactants are removed by washing and peroxidase-conjugated anti-human
+
+IgG is added and reacts with specific IgG. Excess conjugate is removed
+
+by washing; Enzyme substrate and chromogen are added, and the color is
+
+allowed to develop: After adding the Stop Reagent; the resultant color
+
+change is quantified by a spectrophotometric reading 0f optical density
+
+(OD): Sample optical density readings are compared with reference
+
+cut-off OD readings to determine results.
+
+|Intended Use |MRL Diagnostics’ HSV-2 ELISA IgG test presence or absence
+
+of class antibodies to HSV-2 in human Sera: In conjunction with the MRL
+
+HSV-1 ELISA IgG, the test is indicated for sexually active adults or
+
+expectant mothers for aiding in the presumptive diagnosis of HSV
+
+infection: The predictive value of a positive or negative result depends
+
+on the population’s prevalence and the pretest likelihood of HSV-2
+
+infection. The performance of this assay has not been established for
+
+use in a pediatric population, for neonatal screening; for of
+
+immunocompromised patients; or for use with automated equipment testing
+
+testing
+
+|===
+
+
+
+Expected Values the device with masked,
+archived and unselected sera
+
+from 1) sexually active adults over the age of 14 (n 246),
+and 2) from
+
+expectant mothers (n 241).
+The reference method was HSV-2 Western blot
+
+from 4 Pacific Northwest university.
+The observed prevalences and the
+
+hypothetical predictive values for the two populations are shown in the
+
+tables below.
+The positive predictive value will decrease proportionally
+
+to the prevalence of HSV infection as reflected in the table below.
+The
+
+calculations are based on MRL HSV-2 ELISA IgG having 1) a hypothetical
+
+sensitivity of 96.1% & a hypothetical specificity of 97.0% (sexually
+
+active adults),
+and 2) a hypothetical sensitivity of 100% and a
+
+hypothetical specificity 0f 96.1% (expectant mothers)
+
+
+
+== Observed Prevalence with Sexually Active Adults & Expectant Mothers
+
+
+
+Excludes 5 atypical Western blots and ELISA equivocal:
+
+
+
+[width="100%",cols="24%,20%,25%,31%",options="header",]
+
+|===
+
+|Population |HSV-2 - Sero-status |Observed Prevalence - WB |Observed
+
+Prevalence - MRL ELISA
+
+|[Sexually Active Adults |neg |68.5% |67.2%
+
+
+
+| | |31.5% |32.4%
+
+
+
+|Expectant Mothers t |neg |75.6% |72.3%
+
+
+
+| | |24.4% |27.3%
+
+|===
+
+
+
+Excludes 3 atypical Western blots and 1 ELISA equivocal.
+
+
+
+== Prevalence vs Hypothetical Predictive++_++Values++_++
+
+
+
+Note: Serually active adult and expectant mother populations in
+
+different geographic areas may produce different frequency distributions
+
+from the table above.
+Each laboratory should establish frequency
+
+distributions for their specific patient populations
+
+
+
+[width="100%",cols="12%,24%,24%,20%,20%",options="header",]
+
+|===
+
+|Prevalence |Sexually Active Adults - PPV |Sexually Active Adults - NPV
+
+|Expectant Mothers - PPV |Expectant Mothers - NPV
+
+|50% |97.0% |97.0% |96.2% |96.1%
+
+
+
+|40% |95.5% |98.0% |94.5% |97.4%
+
+
+
+|30% |93.2% |98.7% |91.7% |98.3%
+
+
+
+|25% |91.4% |99.0% |89.5% |98.7%
+
+
+
+|20% |88.9% |99.2% |86.5% |99.0%
+
+
+
+|15% |85.0% |99.5% |81.9% |99.3%
+
+
+
+|10% |78.1% |99.7% |74.0% |99.6%
+
+
+
+|5% |62.8% |99.8% |57.4% |99.8%
+
+|===
+
+
+
+indexterm:[sensitivity and specificity, expectant mothers]
+
+Relative Sensitivity and Relative Specificity with Expectant Mothers An
+
+outside investigator assessed the device ’$ relative
+sensitivity and
+
+relative specificity with sera from expectant mothers (n 241).
+The sera
+
+were sequentially submitted to the laboratory,
+archived, and masked The
+
+reference method was HSV-2 Western blot (WB) from a Pacific Northwest
+
+university.
+Of 3 atypical WBs,
+ELISA was 1 equivocal and 2 negatives.
+Of
+
+58 WB positives,
+ELISA was 58 positive.
+Of 180 WB negatives,
+ELISA was
+
+172 negatives,
+7 positives,
+and 1 equivocal
+
+
+
+Relative Sensitivity and Relative Specificity with Expectant Mothers (n
+
+241)
+
+
+
+Excludes three atypical Western blots and one ELISA equivocal
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+|Characteristic | |95% CI
+
+|Sensitivity relative to Western blot |100% (58/58) |93.8-100%
+
+|Specificity relative to Western blot++_++ |96.1% (172/179) |92.1-98.4%
+
+|===
+
+
+
+Relative Sensitivity and Relative Specificity with Sexually Active
+
+Adults outside investigator assessed the device’$ relative sensitivity
+
+and relative specificity with sera from sexually active adults over the
+
+age of 14 (n 246).
+The Sera were sequentially submitted to the
+
+laboratory,
+archived, and masked.
+The reference method was HSV-2 Western
+
+blot from Pacific Northwest university- Of 5 atypical WBs;
+ELISA was 2
+
+equivocal,
+2 negative and positive:
+Of 76 WB positives,
+ELISA was 73
+
+positive and 3 negative:
+Of 165 WB negatives,
+ELISA was 159 negative,
+5
+
+positive; and 1 equivocal.
+An
+
+
+
+Relative Sensitivity and Relative Specificity with Sexually Active
+
+Adults (n ++_++ 246)++_++
+
+
+
+Excludes fve atypical Western blots and one ELISA equivocal
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+|Characteristic |% ELNB)\* |95% CI
+
+|Sensitivity relative to Western blot |96.1 % (73/76) |88.9-99.2%
+
+|Specificity relative to Western blot |97.0% (159/164) |93.0-99.0%
+
+|===
+
+
+
+Relative Sensitivity with Culture Positives An outside investigator
+
+assessed the device’s relative sensitivity using sera from culture
+
+positive patients (n 63).
+Reference methods included culture (infection)
+
+and a HSV-2 Western blot (antibody) from a Pacific Northwest university.
+
+Of 5 atypical WBs,
+ELISA was 2 equivocal,
+2 negative and 1 positive:
+Of
+
+63 culture positives,
+ELISA was 61 positive and 2 negative;
+and WB was
+
+62 positive and 1 negative.
+Of 62 WB positives,
+ELISA was 61 positive
+
+and 1 negative:
+
+
+
+Relative Sensitivity with Culture Positives (Q 63)
+
+
+
+\#Of the 2 ELISA negatives,
+one was WB positive and the other WB
+
+negative
+
+
+
+[width="100%",cols="57%,19%,24%",options="header",]
+
+|===
+
+|Characteristic - Sensitivity relative to culture |96.8% (61/63)\*
+
+|95% CI - 89.0-99.6%
+
+|Sensitivity relative to Western blot |98.4% (61/62)\* |91.3-100%
+
+|===
+
+
+
+Agreement with CDC Panel
+
+
+
+Relative Specificity with 4 Low Prevalence Population The following
+
+information is from a serum panel obtained from the CDC and tested by
+
+MRL Diagnostics:
+The results are presented as 4 means to convey further
+
+information on the performance of this with masked,
+characterized serum
+
+This does not imply an endorsement of the assay by the CDC.
+The panel
+
+consists o 37% positive and 63% negative samples:
+The MRL Diagnostics
+
+HSV-2 ELISA IgG demonstrated 100% total agreement with the CDC results:
+
+Of the results obtained by MRL Diagnostics,
+there was 100% agreement
+
+with the positive specimens and 100% agreement with the negative:
+
+specimens:
+panel: assay
+
+
+
+An outside investigator assessed the device’ $ relative
+specificity sera
+
+from population of college students claiming to lack sexual experience (
+
+81), and having a published HSV-2 antibody prevalence of 2% (4/186)
+
+{plus} The laboratory reference method was a HSV-2 Western blot from a
+
+Pacific Northwest university.
+One atypical WB was an ELISA negative:
+Of
+
+78 WB negatives,
+ELISA was 77 negative and 1 positive:
+Of 2 WB
+
+negatives,
+ELISA was 2 positive using
+
+
+
+Relative Specificity with a Low Prevalence++_++ Population (n = 81)
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+|Characteristic | |95% CI
+
+|Specificity relative to++_++Western blot |98.7% (77/78) |93.1-100%
+
+|Sensitivity relative to Western blot++_++ |100% (2/2) |15.8-100%
+
+|===
+
+
+
+Excludes one atypical Western blot:
+
+
+
+Coreys A. Wald,
+New Developments in the Biology of Genital Herpes,
+in
+
+Clinical Management of Herpes Viruses,++_++ p.46.
+
+
+
+Type Specificity with HSV-1 Western Blot Positives An outside
+
+investigator assessed the device’s type specificity HSV-1 Western blot
+
+positive and HSV-2 Western Blot negative sera from the above described
+
+populations ( = HSV-l culture positives Of 287 HSV-1 WB positive and
+
+HSV-2 WB negative samples,
+ELISA was 276 negatives,
+1 equivocal and 10
+
+positives using
+
+
+
+[width="100%",cols="63%,22%,15%",options="header",]
+
+|===
+
+|Characteristic |% (ELNB)\* |95% CI
+
+|Type-specificity relative to Westerm blot++_++ |96.5% (276/286)
+
+|93.7-98.3%
+
+
+
+|Type cross-reactivity relative to Western blot | |1.7-6.3%
+
+|===
+
+
+
+indexterm:[cross-reactivity, related viruses]
+
+Cross-reactivity with Taxonomically Related Viruses MRL assessed the
+
+device’$ cross-reactivity sera (n = 27) from 1) HSV
+sero-negative by
+
+another manufacturer’$ FDA cleared taxonomically similar viruses
+
+including CMV EBV VCA HHV6 and VZV.
+Discrepants between the FDA cleared
+
+HSV ELISAs and the MRL device were analyzed using a type specific
+
+Western blot from major university located in the Northwestern United
+
+States: using
+
+
+
+Excludes one equivocal ELISA result:
+
+
+
+Cross-reactivity with Taxonomically Related Viruses (n 27)
+
+
+
+Excludes 3 Western blot positives,
+and one discrepant that was not
+
+analyzed with the Western blot because of insufficient volume
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+|IFA IgG Pos |% Agreement Negative\* |95% CI
+
+|CMV |91.7% (11/12) |61.5-99.8%
+
+|EBV VCA |90.9% (20/22) |70.8-98.9%
+
+|HHV6 |90.9% (20/22) |70.8-98.9%
+
+|VZV- | |69.6-98.8%
+
+|Total |90.9% (70/77) |82.2-96.3%
+
+|===
+
+
+
+Intra-assay & Inter-assay Reproducibility internal investigator assessed
+
+the device’$ intra-assay and inter-assay reproducibility by assaying
+
+seven samples in duplicate;
+twice a runs.
+Two sets of samples were
+
+masked duplicates.
+An day,
+
+
+
+Inter-lot Reproducibility
+
+
+
+== Inter-laboratory Reproducibility
+
+
+
+An internal investigator assessed the device’s inter-lot
+
+reproducibility- Five samples were run 0n three separate days with three
+
+separate lots.
+For one lot,
+the samples were run in triplicate,
+and run
+
+in duplicate with the other two lots. different lot of Antigen Wells:
+
+
+
+An internal investigator and two off-site laboratories assessed the
+
+device’s inter - laboratory reproducibility Each of the three
+
+laboratories ran seven samples in triplicate on three different days
+
+Three points were excluded because an incorrect sample (instead of
+
+sample 27) was run one day.
+
+
+
+== Reproducibility
+
+
+
+\#21 & \#26 are same material:
+\*\* \#22 & \#27 are same
+
+material:
+
+
+
+[width="100%",cols="7%,12%,14%,14%,8%,8%,11%,13%,13%",options="header",]
+
+|===
+
+|Sample |Inter- & Intra-assay - Index Mean |Inter- & Intra-assay -
+
+Intra- assay %CV |Inter- & Intra-assay - Inter- assay %fCV |Inter-lot -
+
+Index Mean |Inter-lot - Index %CV |Inter-Laboratory - Index Mean
+
+|Inter-Laboratory - %CV of Lab Means |Inter-Laboratory - Mean of Lab
+
+%CVs
+
+|21\* |0.18 |20.5% |15.9% |0.28 |52,.4% |0.23 |19.6% |173%
+
+
+
+|26\* |0.18 |12.2% |12.4% |NA |NA |0.26 |33.1 % |20.7%
+
+
+
+| |1.23 |6.3% |6.2% |1.16 |5.1% |1.19 |3.9% |7.8%
+
+
+
+|27\*\* |1.22 |5.2% |63% |NA |NA |114 |14.1% |8.8%
+
+
+
+|23 |1.79 |4.7% |5.5% |1.76 |5.4% |1.73 |5.2% |7.1%
+
+
+
+|24 |3.42 |3.2% |7.9% |3.18 |16.7% |2.77 |11.0% |10.8%
+
+
+
+|25 |8.17 |3.0% |6.9% |7.99 |7.4% |6.82 |18.6% |4.5%
+
+|===
+
+
+
+image:ext/hsv-2-elisa-igg-510k-summary-k993724/k993724-510k-summary-image-01.png[Image 1]
+
+
+
+== DEPARTMENT OF HEALTH & HUMAN SERVICES
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+
+
+== FEB 1 2000
+
+
+
+Mr. Michael J. Wagner;
+Senior Regulatory Affairs Specialist MRL
+
+Diagnostics,
+a Focus/MRL Inc. Company 10703 Progress Cypress,
+California
+
+90630 Esq:
+Way
+
+
+
+Re: K993724 +
+Trade Name: HSV-2 ELISA IgG +
+Regulatory Class: III +
+Product Code: MYF +
+Dated: January 10, 2000 +
+Received: January 13,2000
+
+
+
+== Dear Mr. Wagner:
+
+
+
+We have reviewed your Section 510(k) notification of intent to market
+
+the device referenced above and we have determined the device is
+
+substantially equivalent (for the indications for use stated in the
+
+enclosure) to legally marketed predicate devices marketed in interstate
+
+commerce to May 28,
+1976, the enactment date of the Medical Device
+
+Amendments,
+or to devices that have been reclassified in accordance with
+
+the provisions 0f the Federal Food,
+and Cosmetic Act (Act):
+You may,
+
+therefore,
+market the device,
+subject to the general controls provisions
+
+of the Act.
+The general controls provisions of the Act include
+
+requirements for annual registration,
+listing of devices,
+manufacturing
+
+practice, labeling,
+and prohibitions against misbranding and
+
+adulteration:
+prior Drug;
+good
+
+
+
+If your device is classified (see above) into either class II (Special
+
+Controls) or class III (Premarket Approval),
+it may be subject to such
+
+additional controls Existing major regulations affecting your device can
+
+be found in the CodeofFederal Regulations,
+Title 21, Parts 800 to 895. A
+
+substantially equivalent determination assumes compliance with the
+
+Current Good Manufacturing Practice requirements,
+as set forth in the
+
+Quality System Regulation (QS) for Medical Devices:
+General regulation
+
+(21 CFR Part 820) and that;
+through periodic QS inspections,
+the Food
+
+and Administration (FDA) will verify such assumptions.
+Failure to comply
+
+with the GMP regulation may result in regulatory action:
+In addition,
+
+FDA may publish further announcements concerning your device in the
+
+Federal Register:
+Please note:
+this response to your premarket
+
+notification submission does not affect any obligation You might have
+
+under sections 531 through 542 of the Act for devices under the
+
+Electronic Product Radiation Control provisions,
+or other Federal laws O
+
+regulations Drug
+
+
+
+Food and Drug Administration +
+2098 Gaither Road +
+Rockville MD 20850
+
+
+
+This letter will allow you to begin marketing your device as described
+
+in your 510(k) premarket notification.
+The FDA finding of substantial
+
+equivalence of your device to a legally marketed predicate device
+
+results in a classification for your device and thus,
+permits your
+
+device to proceed to the market.
+
+
+
+If you desire specific advice for your device on our labeling regulation
+
+(21 CFR Part 801 and additionally 809.10 for in vitro diagnostic
+
+devices), contact the Office of Compliance at (301) 594-4588.
+
+Additionally,
+for questions on the promotion and advertising of your
+
+device, please contact the Office of Compliance at (301) 594-4639. Also,
+
+please note the regulation entitled;
+"`Misbranding by reference to
+
+premarket notification`" (21CFR 807.97).
+Other general information on
+
+Your responsibilities under the Act may be obtained from the Division of
+
+Small Manufacturers Assistance at its toll-free number (800) 638-2041 o
+
+(301) 443-6597 0r at its internet address
+
+'`http://www.fda:gov/cdrh/dsma/dsmamain html`' please
+
+
+
+Sincerely yours,
+
+
+
+image:ext/hsv-2-elisa-igg-510k-summary-k993724/k993724-510k-summary-image-02.png[Image 2]
+
+
+
+Steven I. Gutman, M.D, MBA. +
+Director +
+Division of Clinical Laboratory Devices +
+Office of Device Evaluation +
+Center for Devices and Radiological Health
+
+
+
+Enclosure
+
+
+
+510(k) Number (if known): +
+K993724
+
+Device Name: +
+HSV-2 ELISA IgG
+
+Indications for Use: +
+indexterm:[indications for use, HSV-2 IgG antibodies]
+MRL Diagnostics’ HSV-2 ELISA IgG test is intended for qualitatively
+detecting the presence or absence of human IgG class antibodies to HSV-2
+in human sera:
+In conjunction with the MRL HSV-1 ELISA IgG,
+the test is
+indicated for testing sexually active adults or expectant mothers for
+aiding in the presumptive diagnosis of HSV infection.
+The predictive
+value of a positive or negative result depends on the population’s
+prevalence and the pretest likelihood of HSV-2 infection.
+The
+performance of this assay has not been established for use in a
+pediatric population,
+for neonatal screening;
+for testing of
+immunocompromised patients,
+or for use with automated equipment.
+
+
+
+PLEASE DONOT WRITE BELOW THIS LINE CONTINUE ON ANOTHER PAGE IF NEEDED)
+
+
+
+Concurrence of CDRH,
+Office of Device Evaluation (ODE)
+
+
+
+Division of Clinical Laboratory Devices S10k) Number ++_++ k99322
+
+
+
+image:ext/hsv-2-elisa-igg-510k-summary-k993724/k993724-510k-summary-image-03.png[Image 3]
+
+
+
+image:ext/hsv-2-elisa-igg-510k-summary-k993724/k993724-510k-summary-image-04.png[Image 4]
+
+
+
+(Optional Format 3-10-98)
+
