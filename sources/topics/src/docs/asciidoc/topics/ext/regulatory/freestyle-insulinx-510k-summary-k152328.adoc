@@ -221,7 +221,8 @@ valid OMB number.”_
 // checked automatically; transcribe it as an AsciiDoc table or verify the image.
 image::ext/freestyle-insulinx-510k-summary-k152328/k152328-510k-summary-image-03.png["Picture on page 4",width=134]
 
-[.underline]##*510(k) Summary*## indexterm:[510(k) summary, K152328]
+[.underline]##*510(k) Summary*##
+indexterm:[510(k) summary, K152328]
 
 According to the requirements per 21 CFR §807.92,
 the following information provides sufficient detail to understand the basis for a determination
