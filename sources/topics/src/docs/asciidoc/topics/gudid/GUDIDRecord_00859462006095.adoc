@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: primary DI, GS1, GMDN, 61777, 23andMe, Personal Genome Service, YouDot, 23ANDME GENOMICS LLC, genomic analysis software, De Novo, DEN140044, QAZ, PKB, PTA
 :topic-summary: Describes the AccessGUDID device record for DI 00859462006095: 23andMe, Inc. Personal Genome Service (PGS), model YouDot, from 23ANDME GENOMICS LLC, over-the-counter single-use genomic analysis interpretive software under GMDN term 61777, product codes QAZ, PKB and PTA, De Novo submissions DEN140044, DEN160026 and DEN170046, not in commercial distribution since June 27, 2019.
-:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record lists three De Novo submissions (DEN140044, DEN160026, DEN170046), not a 510(k), so there is no 510(k) decision summary for this device. The record is not in commercial distribution (end date June 27, 2019). The PDF is a Chrome browser print dated 12/7/26, which is the retrieval date, and it includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text), kept as converted. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Left as converted by decision: page 1 is one table in which the record title runs into the Notice line (the Notice is not an admonition) and the headings 'DEVICE', 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS' and 'GMDN' are plain text; later headings are all level 2; 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled; ligature characters in 'Definition' and 'Identification' are kept. The copyright sign after 'GMDN' in the page-1 heading is in the PDF itself. Re-converted with the data-integrity converter (ike-dex-docs 687d0b8): output identical, 0 DATA-CHECK findings, data-integrity gate passed (25 data tokens, 0 to review). The fidelity check failed the in-order text gate (92.1% against 99%; content recall 100%) because of the scrambled page-1 title and Notice line, and the converter dropped the banner's U.S. flag and close icons; the AccessGUDID logo is kept as image-01. Ten index terms.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record lists three De Novo submissions (DEN140044, DEN160026, DEN170046), not a 510(k), so there is no 510(k) decision summary for this device. The record is not in commercial distribution (end date June 27, 2019). The PDF is a Chrome browser print dated 12/7/26, which is the retrieval date, and it includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text), kept as converted. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Left as converted by decision: page 1 is one table in which the record title runs into the Notice line (the Notice is not an admonition) and the heading 'DEVICE' is plain text; 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled; ligature characters in 'Definition' and 'Identification' are kept. The copyright sign after 'GMDN' in the page-1 heading is in the PDF itself. Re-converted with the data-integrity converter (ike-dex-docs 687d0b8): output identical, 0 DATA-CHECK findings, data-integrity gate passed (25 data tokens, 0 to review). The fidelity check failed the in-order text gate (92.1% against 99%; content recall 100%) because of the scrambled page-1 title and Notice line, and the converter dropped the banner's U.S. flag and close icons; the AccessGUDID logo is kept as image-01. Ten index terms. The headings are structured by the user’s decision to match the PAXgene record (gudid-04053727611659): 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS', 'DEVICE RECORD STATUS', 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS' and 'CUSTOMER CONTACT' are level 2, and 'GMDN' and the headings under the product, sterilization, storage, size and identifier groups are level 3; the device and DI fields are separated by hard line breaks.
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00859462006095: 23andMe, Inc. Personal Genome Service (PGS), 23ANDME GENOMICS LLC. Public Version Number 6, Public Version Date December 5, 2025, DI Record Publish Date July 17, 2018. Accessed December 7, 2026. https://accessgudid.nlm.nih.gov/devices/00859462006095
 :topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
@@ -34,21 +34,27 @@ image:gudid/00859462006095/accessgudid-device-23andme-00859462006095-image-01.pn
 |===
 
 
-DEVICE IDENTIFIER (DI) INFORMATION
+== DEVICE IDENTIFIER (DI) INFORMATION
 |===
 
 |
 
-[.underline]##Brand Name:## 23andMe, Inc. Personal Genome Service®(PGS) [.underline]##Version or Model:## YouDot  [.underline]##Commercial Distribution Status:## Not in Commercial Distribution Catalog Number: n/a  Company Name: 23ANDME GENOMICS LLC  Device Description: 23andMe Personal Genome Service® (PGS) Includes : Carrier Status Report Genetic Health Risk Reports BRCA1/BRCA2 (Selected Variants) | [.underline]##Primary DI Number:## 00859462006095 
-[.underline]##Issuing Agency:## GS1
-Commercial Distribution End Date: June 27, 2019
-[.underline]##Device Count:## 1
+[.underline]##Brand Name:## 23andMe, Inc. Personal Genome Service®(PGS) +
+ [.underline]##Version or Model:## YouDot +
+  [.underline]##Commercial Distribution Status:## Not in Commercial Distribution Catalog Number: n/a +
+   Company Name: 23ANDME GENOMICS LLC +
+    Device Description: 23andMe Personal Genome Service® (PGS) Includes : Carrier Status Report Genetic Health Risk Reports BRCA1/BRCA2 (Selected Variants) 
+    
+    | [.underline]##Primary DI Number:## 00859462006095 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: June 27, 2019 +
+[.underline]##Device Count:## 1 +
 [.underline]##Labeler D-U-N-S® Number++*++:## 144889067 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
 
 |===
 
 
-DEVICE CHARACTERISTICS
+== DEVICE CHARACTERISTICS
 
 [cols="<61,<39",width=100%,options=noheader]
 
@@ -72,6 +78,8 @@ DEVICE CHARACTERISTICS
 |[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
 |===
 
+=== GMDN
+
 GMDN *GMDN©* Term Code, Names and Definitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
 
 indexterm:[device identification, GMDN]
@@ -83,7 +91,7 @@ indexterm:[device identification, GMDN]
 |61777 |Human genomic analysis interpretive software |An interpretive software program intended to be used for the analysis and visualization of human genome data from in vitro diagnostic (IVD) results obtained through molecular genetic testing (e.g., whole genome, targeted genome, or exome analyses). It provides predictive and/or diagnostic information (e.g., gene-drug associations, congenital and/or acquired aneuploidy status, genotype-phenotype relationships) used by a professional in the assessment of patient adverse health condition risk, disease prevention, and/or health management, or for lifestyle guidance as pertains to a patient genomic profile. This software is not an IVD device. |Active |false
 |===
 
-== FDA PRODUCT CODE
+=== FDA PRODUCT CODE
 
 indexterm:[device identification, FDA product code]
 
@@ -98,7 +106,7 @@ indexterm:[device identification, FDA product code]
 |PTA |Genetic Variant Detection And Health Risk Assessment System
 |===
 
-== FDA PREMARKET SUBMISSION
+=== FDA PREMARKET SUBMISSION
 
 indexterm:[device identification, premarket submission]
 
@@ -115,7 +123,7 @@ indexterm:[device identification, premarket submission]
 
 [.underline]##Device Exempt from Premarket Submission:## No
 
-== STERILIZATION
+=== STERILIZATION
 
 indexterm:[device identification, sterilization]
 
@@ -130,7 +138,7 @@ indexterm:[device identification, sterilization]
 |No Sterilization Methods Found
 |===
 
-== STORAGE AND HANDLING
+=== STORAGE AND HANDLING
 
 indexterm:[device identification, storage and handling]
 
@@ -141,7 +149,7 @@ indexterm:[device identification, storage and handling]
 |No storage/handling found
 |===
 
-== CLINICALLY RELEVANT SIZE
+=== CLINICALLY RELEVANT SIZE
 
 [cols="<100",width=64%,options=header]
 |===
@@ -167,7 +175,7 @@ fc231fbe-39e2-4e6e-925b-794ad78557d3
 
 == ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
 
-== PACKAGE DI
+=== PACKAGE DI
 
 indexterm:[device identification, package DI]
 
@@ -178,7 +186,7 @@ indexterm:[device identification, package DI]
 6+|No Package DIs found
 |===
 
-== SECONDARY DI
+=== SECONDARY DI
 
 [cols="<42,<58",width=64%,options=header]
 |===
@@ -187,12 +195,12 @@ indexterm:[device identification, package DI]
 2+|No Secondary DIs found
 |===
 
-== UNIT OF USE DI
+=== UNIT OF USE DI
 
 Unit of Use DI Number:
 No Unit of Use DI Numbers Found
 
-== DIRECT MARKING (DM)
+=== DIRECT MARKING (DM)
 
 indexterm:[device identification, direct marking]
 
@@ -206,7 +214,7 @@ No
 DM DI Number:
 None
 
-== PRODUCTION IDENTIFIER(S) IN UDI
+=== PRODUCTION IDENTIFIER(S) IN UDI
 
 indexterm:[device identification, production identifiers]
 
