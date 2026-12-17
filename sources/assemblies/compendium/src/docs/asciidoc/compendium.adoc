@@ -112,6 +112,32 @@ include::{topics}/topics/dex/510kDecisionSum_K183432.adoc[leveloffset=+2]
 
 include::{topics}/topics/dex/510kDecisionSum_K250856.adoc[leveloffset=+2]
 
+include::{topics}/topics/dex/510kDecisionSum_K191595.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K063329.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K182692.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K102314.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K070660.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K160712.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K251993.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K140447.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K251972.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K250274.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K260184.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K213987.adoc[leveloffset=+2]
+
+include::{topics}/topics/dex/510kDecisionSum_K183446.adoc[leveloffset=+2]
+
 == GUDID Records
 
 include::{topics}/topics/gudid/GUDIDRecord_07332940008581.adoc[leveloffset=+2]
@@ -198,6 +224,10 @@ include::{topics}/topics/gudid/GUDIDRecord_B60290100280.adoc[leveloffset=+2]
 
 include::{topics}/topics/gudid/GUDIDRecord_00630414601878.adoc[leveloffset=+2]
 
+include::{topics}/topics/gudid/GUDIDRecord_00380740175498.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00380740136611.adoc[leveloffset=+2]
+
 include::{topics}/topics/gudid/GUDIDRecord_10758750006915.adoc[leveloffset=+2]
 
 include::{topics}/topics/gudid/GUDIDRecord_30014613202608.adoc[leveloffset=+2]
@@ -227,6 +257,30 @@ include::{topics}/topics/gudid/GUDIDRecord_04015630932443.adoc[leveloffset=+2]
 include::{topics}/topics/gudid/GUDIDRecord_03573026631987.adoc[leveloffset=+2]
 
 include::{topics}/topics/gudid/GUDIDRecord_00357599000172.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00382904439040.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_10816101025029.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_30796918001901.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_10758750006885.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_15420045517509.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00382904428396.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_10758750008827.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00850076346010.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_03573026633523.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00382904454456.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_00380740213879.adoc[leveloffset=+2]
+
+include::{topics}/topics/gudid/GUDIDRecord_03610520506462.adoc[leveloffset=+2]
 
 [index]
 == Index
